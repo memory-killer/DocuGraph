@@ -1,0 +1,6 @@
+.venv
+__pycache__
+*.puml
+.pytest_cache
+*.jar
+.env

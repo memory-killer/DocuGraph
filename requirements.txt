@@ -1,0 +1,8 @@
+langgraph
+langchain
+langchain-openai
+tree-sitter
+tree-sitter-cpp
+pydantic
+pytest
+python-dotenv
